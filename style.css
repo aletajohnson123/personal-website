@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+#navbar {
+    background: linear-gradient(#4A5560, #31383F);
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    padding: 15px 40px;
+    gap: 25px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+}
+
+#navlist {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+#navlist a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#navlist a:hover {
+    color: #FEDD89;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 60px 40px;
+}
+
+/* HOME */
+#home {
+    background: linear-gradient(#F8D7CE, #F2E9EB);
+    text-align: center;
+    padding: 200px 40px;
+    border-radius: 0 0 40px 40px;
+}
+
+#home h1 {
+    font-size: 50px;
+}
+
+#name {
+    color: #DD8EA4;
+}
+
+/* HEADINGS */
+section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #31383F;
+}
+
+/* SKILLS & WORKSHOPS BOXES */
+#skills, #workshops {
+    background: linear-gradient(white, #F2E9EB);
+    padding: 40px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #DD8EA4;
+}
+
+#skills ul, #workshops ul {
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+/* PROJECT BOX */
+#projects {
+    margin: 20px 0;
+}
+
+#project-box {
+    background: linear-gradient(white, #F2E9EB);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #DD8EA4;
+}
+
+/* CONTACT */
+#contact {
+    background: linear-gradient(#4A5560, #31383F);
+    color: white;
+    padding: 60px;
+    border-radius: 40px 40px 0 0;
+}
+
+#contact a {
+    color: #FEDD89;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Prevent navbar overlap */
+body {
+    padding-top: 80px;
+}
